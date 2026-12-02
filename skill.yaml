@@ -1,0 +1,5 @@
+name: subtitle_forge
+title: Subtitle Forge
+description: Generate a timed, reading-speed-safe SRT from a narration script and word timings, re-splitting cues at phrase boundaries until every cue passes CPS, line-length and duration checks.
+category: Media and creation
+include_in_prompt: false

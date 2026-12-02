@@ -1,0 +1,617 @@
+[
+ {
+  "word": "Us",
+  "start": 0.0,
+  "end": 0.438
+ },
+ {
+  "word": "raat",
+  "start": 0.449,
+  "end": 0.832
+ },
+ {
+  "word": "Zaamil",
+  "start": 0.85,
+  "end": 1.303
+ },
+ {
+  "word": "ghar",
+  "start": 1.34,
+  "end": 1.815
+ },
+ {
+  "word": "der",
+  "start": 1.829,
+  "end": 2.234
+ },
+ {
+  "word": "se",
+  "start": 2.245,
+  "end": 2.619
+ },
+ {
+  "word": "aaya,",
+  "start": 2.649,
+  "end": 2.995
+ },
+ {
+  "word": "aur",
+  "start": 3.163,
+  "end": 3.602
+ },
+ {
+  "word": "darwaze",
+  "start": 3.634,
+  "end": 4.009
+ },
+ {
+  "word": "par",
+  "start": 4.042,
+  "end": 4.505
+ },
+ {
+  "word": "hi",
+  "start": 4.516,
+  "end": 4.978
+ },
+ {
+  "word": "use",
+  "start": 5.016,
+  "end": 5.409
+ },
+ {
+  "word": "woh",
+  "start": 5.425,
+  "end": 5.91
+ },
+ {
+  "word": "awaaz",
+  "start": 5.934,
+  "end": 6.289
+ },
+ {
+  "word": "sunai",
+  "start": 6.303,
+  "end": 6.772
+ },
+ {
+  "word": "di",
+  "start": 6.806,
+  "end": 7.269
+ },
+ {
+  "word": "jiska",
+  "start": 7.308,
+  "end": 7.73
+ },
+ {
+  "word": "use",
+  "start": 7.779,
+  "end": 8.178
+ },
+ {
+  "word": "kai",
+  "start": 8.21,
+  "end": 8.676
+ },
+ {
+  "word": "din",
+  "start": 8.71,
+  "end": 9.181
+ },
+ {
+  "word": "se",
+  "start": 9.214,
+  "end": 9.662
+ },
+ {
+  "word": "intezaar",
+  "start": 9.674,
+  "end": 10.049
+ },
+ {
+  "word": "tha.",
+  "start": 10.071,
+  "end": 10.425
+ },
+ {
+  "word": "Ammi",
+  "start": 10.794,
+  "end": 11.151
+ },
+ {
+  "word": "ne",
+  "start": 11.172,
+  "end": 11.609
+ },
+ {
+  "word": "kaha,",
+  "start": 11.634,
+  "end": 12.031
+ },
+ {
+  "word": "beta",
+  "start": 12.199,
+  "end": 12.581
+ },
+ {
+  "word": "pehle",
+  "start": 12.628,
+  "end": 13.067
+ },
+ {
+  "word": "khana",
+  "start": 13.102,
+  "end": 13.469
+ },
+ {
+  "word": "kha",
+  "start": 13.508,
+  "end": 13.874
+ },
+ {
+  "word": "lo,",
+  "start": 13.899,
+  "end": 14.389
+ },
+ {
+  "word": "baatein",
+  "start": 14.575,
+  "end": 15.0
+ },
+ {
+  "word": "baad",
+  "start": 15.038,
+  "end": 15.506
+ },
+ {
+  "word": "mein",
+  "start": 15.547,
+  "end": 15.923
+ },
+ {
+  "word": "ho",
+  "start": 15.934,
+  "end": 16.323
+ },
+ {
+  "word": "jayengi.",
+  "start": 16.344,
+  "end": 16.717
+ },
+ {
+  "word": "Lekin",
+  "start": 17.115,
+  "end": 17.588
+ },
+ {
+  "word": "Zaamil",
+  "start": 17.611,
+  "end": 18.051
+ },
+ {
+  "word": "seedha",
+  "start": 18.076,
+  "end": 18.555
+ },
+ {
+  "word": "apne",
+  "start": 18.584,
+  "end": 18.965
+ },
+ {
+  "word": "kamre",
+  "start": 18.985,
+  "end": 19.411
+ },
+ {
+  "word": "ki",
+  "start": 19.431,
+  "end": 19.861
+ },
+ {
+  "word": "taraf",
+  "start": 19.906,
+  "end": 20.308
+ },
+ {
+  "word": "gaya,",
+  "start": 20.327,
+  "end": 20.818
+ },
+ {
+  "word": "kyunki",
+  "start": 20.998,
+  "end": 21.354
+ },
+ {
+  "word": "use",
+  "start": 21.366,
+  "end": 21.724
+ },
+ {
+  "word": "woh",
+  "start": 21.759,
+  "end": 22.219
+ },
+ {
+  "word": "purani",
+  "start": 22.246,
+  "end": 22.597
+ },
+ {
+  "word": "diary",
+  "start": 22.623,
+  "end": 23.114
+ },
+ {
+  "word": "dhoondni",
+  "start": 23.145,
+  "end": 23.632
+ },
+ {
+  "word": "thi",
+  "start": 23.677,
+  "end": 24.02
+ },
+ {
+  "word": "jisme",
+  "start": 24.059,
+  "end": 24.503
+ },
+ {
+  "word": "uske",
+  "start": 24.534,
+  "end": 24.916
+ },
+ {
+  "word": "walid",
+  "start": 24.952,
+  "end": 25.31
+ },
+ {
+  "word": "ne",
+  "start": 25.337,
+  "end": 25.747
+ },
+ {
+  "word": "aakhri",
+  "start": 25.795,
+  "end": 26.268
+ },
+ {
+  "word": "khwahish",
+  "start": 26.289,
+  "end": 26.706
+ },
+ {
+  "word": "likhi",
+  "start": 26.723,
+  "end": 27.201
+ },
+ {
+  "word": "thi.",
+  "start": 27.246,
+  "end": 27.633
+ },
+ {
+  "word": "Almari",
+  "start": 28.018,
+  "end": 28.451
+ },
+ {
+  "word": "ke",
+  "start": 28.467,
+  "end": 28.923
+ },
+ {
+  "word": "sabse",
+  "start": 28.955,
+  "end": 29.413
+ },
+ {
+  "word": "neeche",
+  "start": 29.445,
+  "end": 29.786
+ },
+ {
+  "word": "wale",
+  "start": 29.809,
+  "end": 30.154
+ },
+ {
+  "word": "khane",
+  "start": 30.201,
+  "end": 30.675
+ },
+ {
+  "word": "mein,",
+  "start": 30.718,
+  "end": 31.106
+ },
+ {
+  "word": "purani",
+  "start": 31.268,
+  "end": 31.741
+ },
+ {
+  "word": "kitaabon",
+  "start": 31.789,
+  "end": 32.144
+ },
+ {
+  "word": "ke",
+  "start": 32.173,
+  "end": 32.525
+ },
+ {
+  "word": "peeche,",
+  "start": 32.566,
+  "end": 33.022
+ },
+ {
+  "word": "diary",
+  "start": 33.187,
+  "end": 33.6
+ },
+ {
+  "word": "mil",
+  "start": 33.632,
+  "end": 34.014
+ },
+ {
+  "word": "hi",
+  "start": 34.059,
+  "end": 34.464
+ },
+ {
+  "word": "gayi.",
+  "start": 34.482,
+  "end": 34.905
+ },
+ {
+  "word": "Usne",
+  "start": 35.294,
+  "end": 35.666
+ },
+ {
+  "word": "kaanpte",
+  "start": 35.688,
+  "end": 36.179
+ },
+ {
+  "word": "haathon",
+  "start": 36.215,
+  "end": 36.623
+ },
+ {
+  "word": "se",
+  "start": 36.653,
+  "end": 37.013
+ },
+ {
+  "word": "pehla",
+  "start": 37.032,
+  "end": 37.424
+ },
+ {
+  "word": "safha",
+  "start": 37.458,
+  "end": 37.834
+ },
+ {
+  "word": "khola,",
+  "start": 37.853,
+  "end": 38.205
+ },
+ {
+  "word": "aur",
+  "start": 38.391,
+  "end": 38.767
+ },
+ {
+  "word": "pehli",
+  "start": 38.813,
+  "end": 39.283
+ },
+ {
+  "word": "satar",
+  "start": 39.296,
+  "end": 39.674
+ },
+ {
+  "word": "ne",
+  "start": 39.71,
+  "end": 40.084
+ },
+ {
+  "word": "hi",
+  "start": 40.099,
+  "end": 40.581
+ },
+ {
+  "word": "uske",
+  "start": 40.614,
+  "end": 41.027
+ },
+ {
+  "word": "hosh",
+  "start": 41.068,
+  "end": 41.531
+ },
+ {
+  "word": "uda",
+  "start": 41.549,
+  "end": 41.905
+ },
+ {
+  "word": "diye.",
+  "start": 41.932,
+  "end": 42.337
+ },
+ {
+  "word": "Likha",
+  "start": 42.716,
+  "end": 43.167
+ },
+ {
+  "word": "tha,",
+  "start": 43.204,
+  "end": 43.693
+ },
+ {
+  "word": "jo",
+  "start": 43.857,
+  "end": 44.259
+ },
+ {
+  "word": "sach",
+  "start": 44.283,
+  "end": 44.754
+ },
+ {
+  "word": "tum",
+  "start": 44.774,
+  "end": 45.144
+ },
+ {
+  "word": "dhoond",
+  "start": 45.172,
+  "end": 45.577
+ },
+ {
+  "word": "rahe",
+  "start": 45.598,
+  "end": 45.977
+ },
+ {
+  "word": "ho,",
+  "start": 46.024,
+  "end": 46.432
+ },
+ {
+  "word": "woh",
+  "start": 46.627,
+  "end": 47.051
+ },
+ {
+  "word": "tumhare",
+  "start": 47.063,
+  "end": 47.554
+ },
+ {
+  "word": "sabse",
+  "start": 47.598,
+  "end": 48.085
+ },
+ {
+  "word": "qareebi",
+  "start": 48.132,
+  "end": 48.601
+ },
+ {
+  "word": "dost",
+  "start": 48.617,
+  "end": 49.032
+ },
+ {
+  "word": "ke",
+  "start": 49.051,
+  "end": 49.452
+ },
+ {
+  "word": "paas",
+  "start": 49.465,
+  "end": 49.863
+ },
+ {
+  "word": "hai,",
+  "start": 49.913,
+  "end": 50.294
+ },
+ {
+  "word": "aur",
+  "start": 50.485,
+  "end": 50.895
+ },
+ {
+  "word": "waqt",
+  "start": 50.922,
+  "end": 51.408
+ },
+ {
+  "word": "bahut",
+  "start": 51.457,
+  "end": 51.882
+ },
+ {
+  "word": "kam",
+  "start": 51.921,
+  "end": 52.286
+ },
+ {
+  "word": "bacha",
+  "start": 52.308,
+  "end": 52.795
+ },
+ {
+  "word": "hai.",
+  "start": 52.828,
+  "end": 53.251
+ },
+ {
+  "word": "Zaamil",
+  "start": 53.641,
+  "end": 53.991
+ },
+ {
+  "word": "ne",
+  "start": 54.025,
+  "end": 54.442
+ },
+ {
+  "word": "foran",
+  "start": 54.486,
+  "end": 54.851
+ },
+ {
+  "word": "phone",
+  "start": 54.899,
+  "end": 55.253
+ },
+ {
+  "word": "uthaya,",
+  "start": 55.271,
+  "end": 55.701
+ },
+ {
+  "word": "lekin",
+  "start": 55.888,
+  "end": 56.265
+ },
+ {
+  "word": "doosri",
+  "start": 56.28,
+  "end": 56.755
+ },
+ {
+  "word": "taraf",
+  "start": 56.775,
+  "end": 57.206
+ },
+ {
+  "word": "sirf",
+  "start": 57.241,
+  "end": 57.645
+ },
+ {
+  "word": "khamoshi",
+  "start": 57.679,
+  "end": 58.099
+ },
+ {
+  "word": "thi.",
+  "start": 58.146,
+  "end": 58.519
+ }
+]
